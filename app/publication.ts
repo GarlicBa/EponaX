@@ -37,6 +37,6 @@ export const authors: Author[] = [
 ];
 
 export const resources: { label: string; href: string; target?: '_blank' }[] = [
-  { label: 'Paper', href: './paper/EponaX_Tech_Report.pdf', target: '_blank' },
-  { label: 'Hugging Face', href: '#top' },
+  { label: 'Paper', href: 'https://arxiv.org/abs/2611.35081', target: '_blank' },
+  { label: 'Hugging Face', href: 'https://huggingface.co/papers/2611.35081', target: '_blank' },
 ];
