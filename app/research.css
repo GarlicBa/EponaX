@@ -451,6 +451,20 @@ details[open]>summary>span { transform:rotate(45deg); }
 .transfer-stats dt { color:var(--soft); font-size:.85rem; }
 .transfer-detail { border-top:1px solid var(--rule); }
 .transfer-detail[open] { padding-bottom:18px; }
+.citation h2 { margin: 0; font-size: clamp(1.65rem, 2.4vw, 2.15rem); line-height: 1.15; color: var(--ink); }
+.citation p { margin: 8px 0 18px; color: var(--soft); line-height: var(--reading-leading); }
+.citation-box {
+  padding: clamp(12px, 1.6vw, 22px); background: #f0f4fa; border: 1px solid var(--rule); border-radius: 8px;
+}
+.citation-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.citation-toolbar span { color: var(--soft); font: 600 .85rem var(--mono); }
+.citation-toolbar button {
+  min-width: 70px; min-height: 36px; padding: 5px 12px; border: 1px solid var(--selection-border);
+  border-radius: 6px; background: white; color: var(--blue); font: inherit; font-size: .875rem;
+}
+.citation-toolbar button:is(:hover, :focus-visible) { border-color: var(--violet); color: var(--violet); }
+.citation-box pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: .875rem/1.55 var(--mono); }
+.citation-box code { font: inherit; }
 .story-footer { background: #f7f9fc; border-top: 1px solid #dbe2ec; }
 .story-footer .story-wrap { display: flex; align-items: center; gap: clamp(10px, 2vw, 26px); min-height: 82px; }
 .story-footer img { display: block; height: auto; }
